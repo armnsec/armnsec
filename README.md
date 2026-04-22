@@ -44,7 +44,6 @@
 - Demonstrated authentication bypass & data extraction  
 - Created professional VAPT report with PoC & CVSS  
 
-👉 (Add link after creating repo)
 
 ---
 
@@ -52,15 +51,12 @@
 - Automated Nmap scanning & reconnaissance  
 - Improved efficiency in information gathering  
 
-👉 (Add link after creating repo)
-
----
+  
 
 ### 🧠 Active Directory Lab
 - Enumeration using BloodHound & enum4linux  
 - Practiced Pass-the-Hash & lateral movement  
 
-👉 (Add link after creating repo)
 
 ---
 
@@ -80,8 +76,8 @@
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: (add your link)  
-- 🎯 TryHackMe: (add your link)  
+- 💼 LinkedIn: https://www.linkedin.com/in/mohd-arman-chaudhary-560208228
+- 🎯 TryHackMe: https://tryhackme.com/p/C1n0  
 - 📧 Email: armanchaudhary0810@gmail.com  
 
 ---
