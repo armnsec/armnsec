@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Mohd Arman Chaudhary  
+# Mohd Arman Chaudhary  
 
 🎯 Junior Penetration Tester (eJPT)  
 🔐 Web • Network • Wireless Security  
