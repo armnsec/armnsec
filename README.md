@@ -77,7 +77,7 @@
 
 ## 📫 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/mohd-arman-chaudhary-560208228
-- 🎯 TryHackMe: https://tryhackme.com/p/C1n0  
+- 🎯 TryHackMe: https://tryhackme.com/p/armnsec 
 - 📧 Email: armanchaudhary0810@gmail.com  
 
 ---
